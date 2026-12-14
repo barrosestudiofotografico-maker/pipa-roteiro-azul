@@ -2,7 +2,7 @@ Pipa • Guia de bolso
 OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright
 Mapzen Terrain Tiles (SRTM) · https://github.com/tilezen/joerd/blob/master/docs/attribution.md
 Open-Meteo · CC BY 4.0 · https://open-meteo.com/
-Créditos e licenças de cada imagem em data/photos.json.
+Fotos dos lugares, autoria e licenças em data/scenes.json. Portfólios em data/editorial.json. Links adicionais e acervo anterior em data/photos.json. Estudos de pose com modelos fictícios gerados por IA.
 
 leaflet
 BSD 2-Clause License
