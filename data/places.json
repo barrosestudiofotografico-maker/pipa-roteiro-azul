@@ -1693,17 +1693,18 @@
   },
   {
     "id": "mercado",
-    "name": "Mercadinho São José",
-    "lat": -6.2290752,
-    "lon": -35.0484377,
+    "name": "Mercadinho São José · Loja 2",
+    "lat": -6.2310952,
+    "lon": -35.0458211,
     "category": "Apoio",
-    "description": "Uma parada perto da praça para comprar água e lanches antes de sair da vila.",
-    "access": "Procure a loja 1 no centro, próxima à Praça do Pescador. A segunda unidade fica mais ao sul.",
+    "description": "Uma pausa para repor água e lanche na avenida. A foto e o trajeto mostram a segunda unidade do São José.",
+    "access": "Procure o letreiro amarelo da loja 2 na Av. Baía dos Golfinhos. A loja 1 fica perto da Praça do Pescador.",
     "parking": null,
-    "hours": "O guia indica 7h–22h. Confirme o horário da unidade no domingo.",
+    "hours": "Confirme o horário da loja 2 antes de sair.",
     "price": null,
     "confidence": "média",
     "sources": [
+      "https://www.vivepipa.com/br/lojas/101-mercadinho-sao-jose--loja-2",
       "https://www.openstreetmap.org/way/94257469",
       "https://www.vivepipa.com/br/lojas/84-mercadinho-sao-jose-loja-1"
     ],
@@ -1721,7 +1722,12 @@
       "mercado",
       "lanche"
     ],
-    "phone": "+558432462311"
+    "phone": "+558432462182",
+    "alternate": {
+      "name": "Loja 1 · perto da Praça do Pescador",
+      "lat": -6.2290752,
+      "lon": -35.0484377
+    }
   },
   {
     "id": "conveniencia",
