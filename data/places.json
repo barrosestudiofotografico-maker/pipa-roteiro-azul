@@ -1,0 +1,1910 @@
+[
+  {
+    "id": "amor",
+    "name": "Praia do Amor",
+    "lat": -6.2305859,
+    "lon": -35.0427869,
+    "category": "Praia",
+    "description": "Pranchas, espuma e piscinas entre pedras. O desenho de coração aparece melhor do alto do Chapadão.",
+    "access": "Siga pela Rua Praia do Amor até o alto da escada marcado no mapa. Desça a pé e mantenha distância das falésias.",
+    "parking": "Deixe a bicicleta antes da escada, em ponto autorizado. Sem paraciclo confirmado.",
+    "hours": "Visite com luz do dia. Confirme se o acesso está liberado.",
+    "price": "Acesso livre. Consumo e estacionamento à parte.",
+    "confidence": "alta",
+    "sources": [
+      "https://pipa.com.br/praiadoamor/",
+      "https://tibaudosul.rn.gov.br/o-que-fazer-em-pipa-e-tibau-do-sul-descubra-os-encantos-de-um-dos-destinos-mais-especiais-do-brasil/",
+      "https://www.vivepipa.com/br/praias/15-praia-do-amor",
+      "https://www.openstreetmap.org/way/445318074"
+    ],
+    "stay": 75,
+    "best": "manhã",
+    "effort": "médio",
+    "tide": "A baixa expõe as pedras. Use a escada para voltar e observe a sinalização de ondas.",
+    "rain": false,
+    "photo": 5,
+    "value": 5,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "chapadao",
+    "name": "Chapadão",
+    "lat": -6.2364732,
+    "lon": -35.0387459,
+    "category": "Mirante",
+    "description": "A curva da Praia do Amor vista de cima, com a terra vermelha em primeiro plano e o mar ao fundo.",
+    "access": "O ponto fica no acesso terrestre ao platô. Avance a pé na área permitida. Não se aproxime da borda nem contorne barreiras.",
+    "parking": "Há estacionamento mapeado perto do Amô. Confira a aceitação de bicicletas e a cobrança.",
+    "hours": null,
+    "price": "Acesso livre. Consumo e estacionamento à parte.",
+    "confidence": "alta",
+    "sources": [
+      "https://www.openstreetmap.org/node/4429456891",
+      "https://tibaudosul.rn.gov.br/o-que-fazer-em-pipa-e-tibau-do-sul-descubra-os-encantos-de-um-dos-destinos-mais-especiais-do-brasil/",
+      "https://www.vivepipa.com/br/praias/7-chapadao",
+      "https://www.openstreetmap.org/way/884721273",
+      "https://www.openstreetmap.org/way/884721267"
+    ],
+    "stay": 35,
+    "best": "manhã",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 5,
+    "value": 5,
+    "checked": "2026-12-14",
+    "warning": "Fique longe da borda. Evite o platô com chuva e vento forte."
+  },
+  {
+    "id": "minas",
+    "name": "Praia das Minas",
+    "lat": -6.2438011,
+    "lon": -35.0380896,
+    "category": "Praia",
+    "description": "Mar aberto, dunas e trechos quase vazios entre o Chapadão e Sibaúma. Dezembro coincide com a temporada de desova.",
+    "access": "O ponto indica a estrada de terra paralela à praia. Confirme o acesso a pé sinalizado. Evite trilhas na borda, ninhos e luz direta nas tartarugas.",
+    "parking": "Não circule pela areia. Sem guarda de bicicletas confirmada.",
+    "hours": "Visite com luz do dia. Confirme se o acesso está liberado.",
+    "price": "Acesso livre. Consumo e estacionamento à parte.",
+    "confidence": "média",
+    "sources": [
+      "https://pipa.com.br/praiadasminas/",
+      "https://www.vivepipa.com/br/praias/16-praia-das-minas",
+      "https://tibaudosul.rn.gov.br/o-que-fazer-em-pipa-e-tibau-do-sul-descubra-os-encantos-de-um-dos-destinos-mais-especiais-do-brasil/",
+      "https://www.openstreetmap.org/way/445318076"
+    ],
+    "stay": 50,
+    "best": "manhã",
+    "effort": "alto",
+    "tide": "Com a maré cheia a faixa de areia encolhe. Volte pela estrada.",
+    "rain": false,
+    "photo": 5,
+    "value": 4,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "sibauma",
+    "name": "Sibaúma",
+    "lat": -6.2786056,
+    "lon": -35.0358357,
+    "category": "Praia",
+    "description": "Vila de origem quilombola, com pesca, arrecifes e o encontro do rio Catu com o mar mais ao sul.",
+    "access": "Chegue pelo acesso da vila. O ponto fica na estrada, antes da praia. Consulte a locadora sobre o trecho de terra e pergunte no local onde descer.",
+    "parking": "Combine a guarda em uma barraca antes de se afastar.",
+    "hours": "Visite com luz do dia. Confirme se o acesso está liberado.",
+    "price": "Acesso livre. Consumo e estacionamento à parte.",
+    "confidence": "média",
+    "sources": [
+      "https://pipa.com.br/sibauma/",
+      "https://tibaudosul.rn.gov.br/o-que-fazer-em-pipa-e-tibau-do-sul-descubra-os-encantos-de-um-dos-destinos-mais-especiais-do-brasil/",
+      "https://www.vivepipa.com/br/praias/17-praia-sibauma",
+      "https://www.openstreetmap.org/node/416654297",
+      "https://www.openstreetmap.org/way/476064780"
+    ],
+    "stay": 70,
+    "best": "manhã",
+    "effort": "alto",
+    "tide": "Na baixa, procure os arrecifes visíveis. Não atravesse a foz a pé.",
+    "rain": false,
+    "photo": 5,
+    "value": 5,
+    "checked": "2026-12-14",
+    "tags": [
+      "comunidade",
+      "quilombola",
+      "pesca"
+    ]
+  },
+  {
+    "id": "madeiro",
+    "name": "Praia do Madeiro",
+    "lat": -6.2231283,
+    "lon": -35.071619,
+    "category": "Praia",
+    "description": "Uma enseada verde com pranchas na água e chance de ver golfinhos cedo. Para almoçar, procure o Madeiros Drinks ou a Barraca da Flora, que informa ter banheiro.",
+    "access": "Ponto no alto da escada da RN-003. Desça a pé se o acesso estiver liberado. Houve deslizamento em 5/11/2026. Evite a base e o topo das falésias.",
+    "parking": "Procure estacionamento autorizado na rodovia, antes da escada. Confirme se recebem bicicletas.",
+    "hours": "Visite com luz do dia. Confirme se o acesso está liberado.",
+    "price": "Acesso livre. Consumo e estacionamento à parte.",
+    "confidence": "alta",
+    "sources": [
+      "https://pipa.com.br/praiadomadeiro/",
+      "https://tibaudosul.rn.gov.br/o-que-fazer-em-pipa-e-tibau-do-sul-descubra-os-encantos-de-um-dos-destinos-mais-especiais-do-brasil/",
+      "https://www.openstreetmap.org/node/4211202691",
+      "https://www.vivepipa.com/br/gastronomia/217-madeiros-drinks",
+      "https://www.vivepipa.com/br/gastronomia/345-praia-do-madeiro-almoco-na-flora",
+      "https://tribunadonorte.com.br/rio-grande-do-norte/falesia-sofre-deslizamento-na-praia-do-madeiro-em-pipa-acesso-ao-publico-segue-livre/",
+      "https://www.openstreetmap.org/way/421814492"
+    ],
+    "stay": 95,
+    "best": "manhã",
+    "effort": "médio",
+    "tide": "A faixa útil diminui quando a água sobe. Volte pela escada e não use o paredão como sombra.",
+    "rain": false,
+    "photo": 5,
+    "value": 5,
+    "checked": "2026-12-14",
+    "warning": "Houve deslizamento em novembro. Verifique a escada e fique longe das falésias.",
+    "tags": [
+      "almoço",
+      "banheiro",
+      "surfe"
+    ]
+  },
+  {
+    "id": "golfinhos",
+    "name": "Baía dos Golfinhos",
+    "lat": -6.2269298,
+    "lon": -35.0608368,
+    "category": "Praia",
+    "description": "Também chamada Praia do Curral. Observe da areia os golfinhos que podem entrar na enseada, sem persegui-los.",
+    "access": "Vá até a Praia do Centro ou o Madeiro. O marcador é a baía, acessível por terra só a pé pela areia. Confirme a passagem nos dois sentidos e retorne antes da subida.",
+    "parking": "Deixe a bicicleta no ponto de origem da caminhada. Não há acesso ciclável à baía.",
+    "hours": "Janela condicionada à maré e ao estado da passagem.",
+    "price": "Acesso livre. Consumo e estacionamento à parte.",
+    "confidence": "alta",
+    "sources": [
+      "https://pipa.com.br/baiadosgolfinhos/",
+      "https://tibaudosul.rn.gov.br/o-que-fazer-em-pipa-e-tibau-do-sul-descubra-os-encantos-de-um-dos-destinos-mais-especiais-do-brasil/",
+      "https://www.vivepipa.com/br/praias/13-baia-dos-golfinhos",
+      "https://www.openstreetmap.org/node/4429534189"
+    ],
+    "stay": 110,
+    "best": "manhã",
+    "effort": "alto",
+    "tide": "Somente com maré baixa e passagem livre na ida e na volta. Não entre se houver dúvida. Fique longe do paredão.",
+    "rain": false,
+    "photo": 5,
+    "value": 5,
+    "checked": "2026-12-14",
+    "manualOnly": true,
+    "warning": "Sem acesso por estrada. Confira a passagem e a janela de retorno antes de sair.",
+    "via": "praia-centro"
+  },
+  {
+    "id": "cacimbinhas",
+    "name": "Praia de Cacimbinhas",
+    "lat": -6.2134434,
+    "lon": -35.0785092,
+    "category": "Praia",
+    "description": "Vento, pipas de kitesurfe e uma praia extensa. A escada do lado do Barravento leva ao trecho sul.",
+    "access": "O marcador fica na RN-003, junto à entrada da escadaria no trecho sul. Confirme se está aberta. Pare em local permitido e desça a pé. Evite a base das falésias.",
+    "parking": "O Barravento anuncia estacionamento. Consulte antes de deixar as bicicletas.",
+    "hours": "Visite com luz do dia. Confirme se o acesso está liberado.",
+    "price": "Acesso livre. Consumo e estacionamento à parte.",
+    "confidence": "média",
+    "sources": [
+      "https://pipa.com.br/cacimbinhas/",
+      "https://www.vivepipa.com/br/praias/11-praia-das-cacimbinhas",
+      "https://www.openstreetmap.org/way/1159506501",
+      "https://www.vivepipa.com/br/gastronomia/211-barravento-ostras-em-cacimbinhas",
+      "https://cidadeturismo.com.br/nordeste/rio-grande-do-norte/tibau-do-sul/atrativo/praia-de-cacimbinhas",
+      "https://www.openstreetmap.org/way/1159506502"
+    ],
+    "stay": 60,
+    "best": "tarde",
+    "effort": "alto",
+    "tide": "Águas profundas e vento constante. A maré alta reduz o espaço longe das falésias.",
+    "rain": false,
+    "photo": 5,
+    "value": 5,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "centro",
+    "name": "Centro de Pipa",
+    "lat": -6.2288822,
+    "lon": -35.0485227,
+    "category": "Cultura",
+    "description": "A Praça do Pescador liga a avenida à praia. Bom ponto de encontro para os três antes de explorar as ruas laterais.",
+    "access": "Use a praça como referência. Desça da bicicleta em trechos cheios. O festival Let’s Pipa começa em 27/12. Reserve folga para circular.",
+    "parking": "No centro, confira o estacionamento junto ao terminal antes de entrar nas ruas cheias.",
+    "hours": null,
+    "price": "Praça de acesso livre.",
+    "confidence": "alta",
+    "sources": [
+      "https://pipa.com.br/praiadocentro/",
+      "https://tibaudosul.rn.gov.br/o-que-fazer-em-pipa-e-tibau-do-sul-descubra-os-encantos-de-um-dos-destinos-mais-especiais-do-brasil/",
+      "https://www.openstreetmap.org/node/4429428707",
+      "https://www.turmadoticket.com.br/evento/letspipa2027/"
+    ],
+    "stay": 25,
+    "best": "livre",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "tibau",
+    "name": "Centro de Tibau do Sul",
+    "lat": -6.1872965,
+    "lon": -35.0905246,
+    "category": "Cultura",
+    "description": "O caminho entre a matriz e a lagoa mostra outro ritmo da região, com comércio de bairro e ruas de pedra.",
+    "access": "Ponto de referência na sede municipal. Siga a sinalização da Av. Governador Aluízio Alves para chegar à orla.",
+    "parking": null,
+    "hours": null,
+    "price": "Ruas públicas.",
+    "confidence": "alta",
+    "sources": [
+      "https://pipa.com.br/tibau-do-sul/",
+      "https://www.openstreetmap.org/way/67328483",
+      "https://www.openstreetmap.org/node/4427684662",
+      "https://www.openstreetmap.org/node/415521500"
+    ],
+    "stay": 25,
+    "best": "tarde",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 3,
+    "value": 4,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "guarairas",
+    "name": "Lagoa de Guaraíras",
+    "lat": -6.1828395,
+    "lon": -35.0907533,
+    "category": "Mirante",
+    "description": "Na margem de Tibau, acompanhe o céu mudando de cor no reflexo da água e os barcos cruzando o quadro.",
+    "access": "Ponto na Rua da Praia, junto ao Largo da Barra. Procure uma vista pública da orla sem bloquear a fila da balsa. Não depende de travessia.",
+    "parking": "Consulte os estacionamentos no acesso à orla. Sem bicicletário confirmado.",
+    "hours": null,
+    "price": "Contemplar da orla é livre. Deques privados e barcos cobram à parte.",
+    "confidence": "alta",
+    "sources": [
+      "https://pipa.com.br/tibau-do-sul/",
+      "https://www.vivepipa.com/br/praias/8-praia-lagoa-guarairas",
+      "https://tibaudosul.rn.gov.br/o-que-fazer-em-pipa-e-tibau-do-sul-descubra-os-encantos-de-um-dos-destinos-mais-especiais-do-brasil/",
+      "https://www.vivepipa.com/br/gastronomia/285-pier-29-por-do-sol-na-lagoa-de-guarairas",
+      "https://www.openstreetmap.org/way/444339260"
+    ],
+    "stay": 50,
+    "best": "pôr do sol",
+    "effort": "baixo",
+    "tide": "A maré muda o desenho dos bancos de areia. Fotografe de terra firme.",
+    "rain": false,
+    "photo": 5,
+    "value": 5,
+    "checked": "2026-12-14",
+    "tags": [
+      "lagoa",
+      "pôr do sol",
+      "barcos"
+    ]
+  },
+  {
+    "id": "santuario",
+    "name": "Santuário Ecológico de Pipa",
+    "lat": -6.2263134,
+    "lon": -35.0656795,
+    "category": "Natureza",
+    "description": "Trilhas de Mata Atlântica e mirantes sobre o mar. Pergunte pelo Passeio do Peroba, de 300 m, e pelo Caminho do Jacu, de 200 m.",
+    "access": "Portaria na RN-003. Confirme o mapa de trilhas do dia. Caminhe apenas nos trechos liberados e planeje a volta à portaria antes das 17h.",
+    "parking": "Há estacionamento na entrada. Peça autorização para prender as bicicletas.",
+    "hours": "Diário. Planeje de 8h a 17h e confirme a última entrada.",
+    "price": "Ingresso de adulto anunciado a R$ 30 no Passeios Pipa. Confirme o valor na portaria.",
+    "confidence": "média",
+    "sources": [
+      "https://pipa.com.br/santuarioecologico/",
+      "https://tibaudosul.rn.gov.br/o-que-fazer-em-pipa-e-tibau-do-sul-descubra-os-encantos-de-um-dos-destinos-mais-especiais-do-brasil/",
+      "https://mail.vivepipa.com/br/publicacoes/blog/74-conheca-o-santuario-ecologico-da-praia-da-pipa-rn",
+      "https://www.openstreetmap.org/node/813263680",
+      "https://passeiospipa.com.br/passeio/santuario-ecologico-de-pipa"
+    ],
+    "stay": 90,
+    "best": "manhã",
+    "effort": "médio",
+    "tide": null,
+    "rain": false,
+    "photo": 5,
+    "value": 5,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "27": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "28": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    "open": "08:00",
+    "close": "17:00",
+    "tags": [
+      "trilha",
+      "fauna",
+      "tartarugas"
+    ]
+  },
+  {
+    "id": "mirante-sunset",
+    "name": "Mirante Sunset Bar",
+    "lat": -6.2293651,
+    "lon": -35.0462584,
+    "category": "Bar",
+    "description": "Uma série de terraços acima da vila, com música e a vista mudando a cada lance de escada.",
+    "access": "Rua do Mirante, 1, em Pipa. Entre pela rua da Gelateria Preciosa e confirme a entrada da pousada. Há subida e degraus. O ponto no mapa é aproximado.",
+    "parking": "Vá a pé a partir do centro se já tiver devolvido as bicicletas.",
+    "hours": "A partir das 16h. No domingo, planeje até 19h. Algumas programações vão até 20h. Confirme a agenda.",
+    "price": "O Passeios Pipa anuncia R$ 50 por pessoa no domingo e R$ 70 no sábado. Confirme a tarifa de Réveillon e o consumo.",
+    "confidence": "média",
+    "sources": [
+      "https://www.mirantesunsetbar.com.br/",
+      "https://pipa.com.br/mirantesunsetbar/",
+      "https://www.openstreetmap.org/way/791264075",
+      "https://conectapipa.com.br/empresas-em-tibau-do-sul/",
+      "https://www.vivepipa.com/br/gastronomia/138-mirante-sunset-bar",
+      "https://passeiospipa.com.br/passeio/mirante-sunset-bar"
+    ],
+    "stay": 80,
+    "best": "pôr do sol",
+    "effort": "médio",
+    "tide": null,
+    "rain": false,
+    "photo": 5,
+    "value": 5,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "16:00",
+          "20:00"
+        ]
+      ],
+      "27": [
+        [
+          "16:00",
+          "19:00"
+        ]
+      ],
+      "28": [
+        [
+          "16:00",
+          "19:00"
+        ]
+      ]
+    },
+    "open": "16:00",
+    "close": "19:00",
+    "phone": "+5584981547878"
+  },
+  {
+    "id": "marinas",
+    "name": "Lounge Sunset Marinas",
+    "lat": -6.1838237,
+    "lon": -35.0905117,
+    "category": "Bar",
+    "description": "Um fim de tarde na margem da lagoa, com luz passando entre os barcos e mesas ao ar livre.",
+    "access": "Av. Governador Aluízio Alves, 301, Tibau do Sul. O ponto indica o resort. Pergunte na recepção pelo lounge e confirme se recebem visitantes.",
+    "parking": "Estacionamento de clientes mapeado junto ao hotel. Verifique se aceitam bicicletas.",
+    "hours": "Diretório indica sábado 14h–23h e domingo e segunda 14h–22h. Confirme com o lounge no (84) 98136-6498.",
+    "price": "Ingresso, consumo e condições de alta temporada a confirmar.",
+    "confidence": "média",
+    "sources": [
+      "https://resortmarinas.com.br/",
+      "https://www.google.com.br/travel/hotels/entity/CgsI0NLckpWfuKDdARAB",
+      "https://www.nightclubs1.com/BR/Tibau-do-Sul/300429253692200/Lounge-Sunset-Marinas",
+      "https://conectapipa.com.br/empresas-em-tibau-do-sul/",
+      "https://www.openstreetmap.org/way/734026807"
+    ],
+    "stay": 80,
+    "best": "pôr do sol",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 5,
+    "value": 5,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "14:00",
+          "23:00"
+        ]
+      ],
+      "27": [
+        [
+          "14:00",
+          "22:00"
+        ]
+      ],
+      "28": [
+        [
+          "14:00",
+          "22:00"
+        ]
+      ]
+    },
+    "open": "14:00",
+    "close": "22:00",
+    "phone": "+5584981366498"
+  },
+  {
+    "id": "praia-centro",
+    "name": "Praia do Centro",
+    "lat": -6.2275116,
+    "lon": -35.0506931,
+    "category": "Praia",
+    "description": "Piscinas entre os recifes na baixa, embarcações coloridas e barracas para um mergulho com pausa para comer.",
+    "access": "Desça da Praça do Pescador a pé. Para a Baía dos Golfinhos, avalie aqui se há passagem e tempo de voltar antes que a água suba.",
+    "parking": "Deixe as bicicletas no centro antes da descida.",
+    "hours": "Visite com luz do dia. Confirme se o acesso está liberado.",
+    "price": "Acesso livre. Consumo e estacionamento à parte.",
+    "confidence": "alta",
+    "sources": [
+      "https://pipa.com.br/praiadocentro/",
+      "https://tibaudosul.rn.gov.br/o-que-fazer-em-pipa-e-tibau-do-sul-descubra-os-encantos-de-um-dos-destinos-mais-especiais-do-brasil/",
+      "https://www.vivepipa.com/br/praias/14-praia-do-centro",
+      "https://www.openstreetmap.org/node/4429426698"
+    ],
+    "stay": 65,
+    "best": "manhã",
+    "effort": "baixo",
+    "tide": "Na baixa, os recifes ficam mais visíveis. Na alta, não tente passar pelas pedras.",
+    "rain": false,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "rua-do-ceu",
+    "name": "Rua do Céu",
+    "lat": -6.2289152,
+    "lon": -35.0507715,
+    "category": "Cultura",
+    "description": "Uma ladeira curta com fachadas coloridas, mesas e calçamento de pedra. A luz de manhã facilita retratos sem tanta gente.",
+    "access": "Entre pela Av. Baía dos Golfinhos, perto da Real de 14. Empurre a bicicleta nas pedras, sobretudo se estiverem molhadas.",
+    "parking": null,
+    "hours": null,
+    "price": "Rua de acesso livre. Mesas e estabelecimentos privados.",
+    "confidence": "alta",
+    "sources": [
+      "https://www.vivepipa.com/br/gastronomia/368-trio-pizza-napolitana-e-crepes-na-rua-do-ceu",
+      "https://pipa.com.br/macoco/",
+      "https://www.openstreetmap.org/way/94257493"
+    ],
+    "stay": 20,
+    "best": "manhã",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 5,
+    "value": 4,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "igreja",
+    "name": "Capela de São Sebastião",
+    "lat": -6.2282974,
+    "lon": -35.0472813,
+    "category": "Cultura",
+    "description": "O largo diante da igreja do padroeiro de Pipa é um bom lugar para alternar retratos e cenas da vida na vila.",
+    "access": "Chegue pelo Largo São Sebastião e faça a visita externa. Se houver celebração, mantenha a passagem desimpedida.",
+    "parking": null,
+    "hours": null,
+    "price": "Exterior livre.",
+    "confidence": "alta",
+    "sources": [
+      "https://pipa.com.br/sao-sebastiao/",
+      "https://www.openstreetmap.org/way/87245370",
+      "https://www.openstreetmap.org/way/94257542"
+    ],
+    "stay": 15,
+    "best": "manhã",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "giz",
+    "name": "Praia do Giz",
+    "lat": -6.1875987,
+    "lon": -35.0879251,
+    "category": "Praia",
+    "description": "Caminhada pela areia entre falésias e coqueiros, fora do movimento da praia principal de Tibau.",
+    "access": "O ponto é o Hotel Casablanca, referência para localizar a escada pública ao lado. Confirme a descida antes de deixar as bicicletas. O clube Ponta do Pirambu tem entrada própria paga.",
+    "parking": null,
+    "hours": "Visite com luz do dia. Confirme se o acesso está liberado.",
+    "price": "Acesso livre. Consumo e estacionamento à parte.",
+    "confidence": "média",
+    "sources": [
+      "https://pipa.com.br/praiadogiz/",
+      "https://www.vivepipa.com/br/praias/10-praia-do-giz",
+      "https://www.vivepipa.com/br/hospedagem/23-hotel-casablanca-"
+    ],
+    "stay": 60,
+    "best": "manhã",
+    "effort": "médio",
+    "tide": "Prefira maré baixa e retorno pela escada. Não fique junto à falésia.",
+    "rain": false,
+    "photo": 5,
+    "value": 4,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "balsa",
+    "name": "Foz do rio Catu e balsa",
+    "lat": -6.2847077,
+    "lon": -35.036653,
+    "category": "Natureza",
+    "description": "A balsa de Sibaúma marca o encontro do rio com o mar. Observe da margem o ritmo das travessias e os reflexos do céu.",
+    "access": "O ponto fica na margem de Sibaúma. Vá a pé nos trechos de areia e fique fora do embarque. A travessia para a Barra do Cunhaú não integra o percurso.",
+    "parking": null,
+    "hours": null,
+    "price": "Observação da margem livre. Tarifa da balsa desconhecida.",
+    "confidence": "média",
+    "sources": [
+      "https://pipa.com.br/sibauma/",
+      "https://www.vivepipa.com/br/praias/17-praia-sibauma",
+      "https://www.openstreetmap.org/way/94121032",
+      "https://www.openstreetmap.org/node/282310385"
+    ],
+    "stay": 30,
+    "best": "manhã",
+    "effort": "médio",
+    "tide": "A correnteza e a extensão dos bancos de areia variam. Não atravesse a foz a pé.",
+    "rain": false,
+    "photo": 5,
+    "value": 4,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "praia-tibau",
+    "name": "Praia de Tibau do Sul",
+    "lat": -6.1820229,
+    "lon": -35.0902469,
+    "category": "Praia",
+    "description": "Na Praia da Barra, a lagoa encontra o mar. As barracas da orla fazem dela uma boa base para almoçar.",
+    "access": "Ponto de acesso pela Rua da Praia. Continue a pé para as barracas, sem entrar no fluxo de embarque da balsa para Malembá.",
+    "parking": "Confira estacionamento pago na descida da avenida. Não há guarda de e-bikes confirmada.",
+    "hours": "Visite com luz do dia. Confirme se o acesso está liberado.",
+    "price": "Acesso livre. Consumo e estacionamento à parte.",
+    "confidence": "alta",
+    "sources": [
+      "https://pipa.com.br/tibau-do-sul/",
+      "https://www.vivepipa.com/br/praias/8-praia-lagoa-guarairas",
+      "https://www.openstreetmap.org/node/4044600033",
+      "https://www.openstreetmap.org/way/444339260"
+    ],
+    "stay": 55,
+    "best": "tarde",
+    "effort": "baixo",
+    "tide": "A correnteza pode mudar na boca da lagoa. Observe a sinalização local.",
+    "rain": false,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "falesias",
+    "name": "Mirante de Cacimbinhas",
+    "lat": -6.2049819,
+    "lon": -35.0815216,
+    "category": "Mirante",
+    "description": "Uma curva longa da costa, com as dunas de um lado da estrada e o mar do outro. Vale a pausa mesmo sem descer à praia.",
+    "access": "Ponto de referência na RN-003 próximo às falésias. Pare apenas se houver recuo permitido fora da pista. Vá a pé por caminho sinalizado, longe da borda.",
+    "parking": "Não há confirmação de estacionamento para bicicletas nem de trilha ciclável pelas dunas.",
+    "hours": null,
+    "price": "Contemplar da estrada é livre. Acesso ao parque de dunas a confirmar.",
+    "confidence": "média",
+    "sources": [
+      "https://pipa.com.br/cacimbinhas/",
+      "https://www.vivepipa.com/br/praias/11-praia-das-cacimbinhas",
+      "https://cidadeturismo.com.br/nordeste/rio-grande-do-norte/tibau-do-sul/atrativo/praia-de-cacimbinhas",
+      "https://www.google.com.br/travel/hotels/entity/CgsI0NLckpWfuKDdARAB",
+      "https://www.openstreetmap.org/way/444339265"
+    ],
+    "stay": 20,
+    "best": "tarde",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 5,
+    "value": 5,
+    "checked": "2026-12-14",
+    "warning": "Se não houver local seguro para parar, siga viagem.",
+    "tags": [
+      "dunas",
+      "mirante",
+      "falésia"
+    ]
+  },
+  {
+    "id": "mirante-cipo",
+    "name": "Mirante de Cipó",
+    "lat": -6.2229288,
+    "lon": -35.0676298,
+    "category": "Mirante",
+    "description": "Uma vista da mata sobre o Madeiro, para procurar a linha da arrebentação entre os galhos.",
+    "access": "Ponto interno do Santuário. Vá primeiro à portaria da RN-003. Confirme o nome e a abertura da trilha no mapa do dia. Caminhe sem sair da trilha.",
+    "parking": "Na entrada da reserva, se autorizado.",
+    "hours": "Depende da trilha liberada pela portaria.",
+    "price": "Visita vinculada ao ingresso do Santuário. Confirme o acesso.",
+    "confidence": "baixa",
+    "sources": [
+      "https://www.openstreetmap.org/node/813263680",
+      "https://pipa.com.br/santuarioecologico/",
+      "https://www.openstreetmap.org/node/4406291313"
+    ],
+    "stay": 35,
+    "best": "manhã",
+    "effort": "médio",
+    "tide": null,
+    "rain": false,
+    "photo": 5,
+    "value": 4,
+    "checked": "2026-12-14",
+    "manualOnly": true,
+    "via": "santuario"
+  },
+  {
+    "id": "pirambu",
+    "name": "Ponta do Pirambu",
+    "lat": -6.1872036,
+    "lon": -35.0860889,
+    "category": "Natureza",
+    "description": "Um dia de praia com piscina e restaurante sobre o Giz. Faz sentido para quem quer reduzir os deslocamentos.",
+    "access": "Rua Sem Pescoço, 250. Entrada privada com limite de vagas. Confira o valor para 27/12 antes de planejar a parada.",
+    "parking": "A casa anuncia estacionamento. Consulte a recepção sobre bicicletas.",
+    "hours": "10h–17h, conforme disponibilidade de cada dia.",
+    "price": "Day use anunciado a partir de R$ 50 por pessoa. Tarifa da data e consumo a confirmar.",
+    "confidence": "média",
+    "sources": [
+      "https://pipa.com.br/praiadogiz/",
+      "https://reservadayuse.pontadopirambu.com.br/day-use-2727",
+      "https://conectapipa.com.br/empresas-em-tibau-do-sul/",
+      "https://www.openstreetmap.org/way/495071999"
+    ],
+    "stay": 180,
+    "best": "manhã",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 5,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "27": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "28": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ]
+    },
+    "open": "10:00",
+    "close": "17:00",
+    "manualOnly": true,
+    "phone": "+5584999242146"
+  },
+  {
+    "id": "vila",
+    "name": "Vila da Pipa Shopping",
+    "lat": -6.2279214,
+    "lon": -35.052195,
+    "category": "Cultura",
+    "description": "Galeria aberta na avenida principal com comércio, gastronomia e uma vista da praia entre as construções.",
+    "access": "Entre a pé pela Av. Baía dos Golfinhos. Confira se o espaço com vista para o mar está aberto a visitantes.",
+    "parking": null,
+    "hours": "As fontes divergem. Planeje entre 10h e 21h e confirme o horário de cada loja.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.openstreetmap.org/way/741236869",
+      "https://www.openstreetmap.org/node/8016032985",
+      "https://www.vivepipa.com/br/lojas/42-vila-da-pipa-shopping-"
+    ],
+    "stay": 25,
+    "best": "tarde",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 4,
+    "value": 3,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "27": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "28": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ]
+    },
+    "open": "10:00",
+    "close": "21:00"
+  },
+  {
+    "id": "santo-antonio",
+    "name": "Matriz de Santo Antônio",
+    "lat": -6.1871293,
+    "lon": -35.0913452,
+    "category": "Cultura",
+    "description": "A fachada da igreja de Santo Antônio de Lisboa marca o centro de Tibau do Sul. Boa parada curta antes de descer à lagoa.",
+    "access": "Chegue pela praça no centro de Tibau. Considere só o exterior e confirme na igreja os horários para entrar.",
+    "parking": null,
+    "hours": null,
+    "price": "Exterior livre.",
+    "confidence": "alta",
+    "sources": [
+      "https://www.arquidiocesedenatal.org.br/vicariato-sul",
+      "https://www.openstreetmap.org/node/4427684662"
+    ],
+    "stay": 15,
+    "best": "tarde",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 4,
+    "value": 3,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "porto",
+    "name": "Porto de Pipa",
+    "lat": -6.2272289,
+    "lon": -35.0500229,
+    "category": "Cultura",
+    "description": "Uma pausa para observar a saída das embarcações e os detalhes de cordas e cascos no trecho central da praia.",
+    "access": "Chegue a pé pela Praia do Centro e não fique na faixa de embarque. O ponto indica o trecho do porto, não uma bilheteria.",
+    "parking": null,
+    "hours": null,
+    "price": "Observação livre. Passeios são cobrados à parte.",
+    "confidence": "média",
+    "sources": [
+      "https://pipa.com.br/praiadocentro/",
+      "https://tibaudosul.rn.gov.br/o-que-fazer-em-pipa-e-tibau-do-sul-descubra-os-encantos-de-um-dos-destinos-mais-especiais-do-brasil/",
+      "https://www.openstreetmap.org/node/1741396052"
+    ],
+    "stay": 20,
+    "best": "manhã",
+    "effort": "baixo",
+    "tide": "O movimento de embarque e a área de areia dependem da maré.",
+    "rain": false,
+    "photo": 4,
+    "value": 3,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "pipa-cafe",
+    "name": "Pipa Café",
+    "lat": -6.2283106,
+    "lon": -35.0537276,
+    "category": "Café",
+    "description": "Café da manhã e sobremesas na Galeria Kanto da Pipa. Boa pausa antes de pegar a estrada para o Madeiro. Tem banheiro e wi-fi.",
+    "access": "Av. Baía dos Golfinhos, 234. Domingo, passe antes do meio-dia. Peça mesa no salão se o tempo fechar.",
+    "parking": "Há estacionamento mapeado na região da galeria. Confira a guarda de bicicletas.",
+    "hours": "Sábado 7h–20h, domingo 8h–12h. Segunda fecha.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.openstreetmap.org/way/741236863",
+      "https://www.vivepipa.com/br/gastronomia/244-pipa-cafe-cafeteria-no-centro-da-pipa"
+    ],
+    "stay": 35,
+    "best": "manhã",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "27": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "28": []
+    },
+    "open": "08:00",
+    "close": "12:00",
+    "tags": [
+      "café",
+      "cafeteria",
+      "banheiro",
+      "café da manhã"
+    ],
+    "phone": "+5584994576957"
+  },
+  {
+    "id": "croissant",
+    "name": "Sr. Croissant",
+    "lat": -6.2335776,
+    "lon": -35.0498465,
+    "category": "Café",
+    "description": "Uma padaria para abrir a manhã com folhados e cappuccino ou levar pão para uma pausa no caminho. Há banheiro no salão.",
+    "access": "Rua dos Flamingos, fora do trecho mais movimentado da avenida. Confira a fornada antes de pedir.",
+    "parking": null,
+    "hours": "Todos os dias, 07:30–20:00.",
+    "price": null,
+    "confidence": "alta",
+    "sources": [
+      "https://www.vivepipa.com/br/gastronomia/275-sr-croissant-croissant-e-pao-na-pipa",
+      "https://www.openstreetmap.org/node/12568250401"
+    ],
+    "stay": 30,
+    "best": "manhã",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "07:30",
+          "20:00"
+        ]
+      ],
+      "27": [
+        [
+          "07:30",
+          "20:00"
+        ]
+      ],
+      "28": [
+        [
+          "07:30",
+          "20:00"
+        ]
+      ]
+    },
+    "open": "07:30",
+    "close": "20:00",
+    "tags": [
+      "café",
+      "cafeteria",
+      "padaria",
+      "banheiro"
+    ],
+    "phone": "+5584994046092"
+  },
+  {
+    "id": "real-14",
+    "name": "Real de 14",
+    "lat": -6.2284823,
+    "lon": -35.0504883,
+    "category": "Café",
+    "description": "Sorveteria da avenida. Escolham três sabores diferentes para uma prova em grupo antes de subir a Rua do Céu.",
+    "access": "Av. Baía dos Golfinhos, 617. O guia local indica banheiro para clientes.",
+    "parking": null,
+    "hours": "Todos os dias, das 9h30 à meia-noite.",
+    "price": null,
+    "confidence": "alta",
+    "sources": [
+      "https://sorveteriarealde14.com.br/index.html",
+      "https://www.vivepipa.com/br/gastronomia/31-real-de-14-sorveteria-tradicional-da-pipa",
+      "https://www.openstreetmap.org/node/4375903792"
+    ],
+    "stay": 20,
+    "best": "tarde",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "09:30",
+          "24:00"
+        ]
+      ],
+      "27": [
+        [
+          "09:30",
+          "24:00"
+        ]
+      ],
+      "28": [
+        [
+          "09:30",
+          "24:00"
+        ]
+      ]
+    },
+    "open": "09:30",
+    "close": "24:00",
+    "tags": [
+      "sorvete",
+      "banheiro"
+    ],
+    "phone": "+558432462083"
+  },
+  {
+    "id": "preciosa",
+    "name": "Gelateria Preciosa",
+    "lat": -6.2292955,
+    "lon": -35.0468043,
+    "category": "Café",
+    "description": "Gelato de produção local com sabores que mudam ao longo do dia. Uma pausa curta na subida para o mirante.",
+    "access": "Referência no Largo São Sebastião. O ponto é aproximado. A casa informa mesas e banheiro para clientes.",
+    "parking": null,
+    "hours": "Sábado 12h–0h, domingo e segunda 12h–23h. Confirme a vitrine do dia.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://preciosagelateria.com.br/nossa-loja/",
+      "https://www.openstreetmap.org/node/4406293305",
+      "https://www.vivepipa.com/br/gastronomia/33-preciosa-gelato-artesanal-italiano-na-pipa"
+    ],
+    "stay": 25,
+    "best": "tarde",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "27": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ],
+      "28": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ]
+    },
+    "open": "12:00",
+    "close": "23:00",
+    "tags": [
+      "sorvete",
+      "banheiro"
+    ],
+    "phone": "+5584999670115"
+  },
+  {
+    "id": "madeiros-drinks",
+    "name": "Madeiros Drinks",
+    "lat": -6.2221505,
+    "lon": -35.071107,
+    "category": "Comer",
+    "description": "Peixe, camarão e bebidas de fruta na areia do Madeiro. Permite almoçar sem subir de volta à rodovia.",
+    "access": "Desça pela escadaria da RN-003 a pé. A barraca fica na praia. Confira se funciona no dia e escolha mesa afastada da falésia.",
+    "parking": "Deixe as bicicletas no alto, em estacionamento que aceite e-bikes.",
+    "hours": "Todos os dias, 09:00–16:00.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.openstreetmap.org/way/421814492",
+      "https://pipa.com.br/praiadomadeiro/",
+      "https://tribunadonorte.com.br/rio-grande-do-norte/falesia-sofre-deslizamento-na-praia-do-madeiro-em-pipa-acesso-ao-publico-segue-livre/",
+      "https://www.vivepipa.com/br/gastronomia/217-madeiros-drinks"
+    ],
+    "stay": 75,
+    "best": "almoço",
+    "effort": "médio",
+    "tide": "Na cheia confirme se há espaço para ficar longe do paredão.",
+    "rain": false,
+    "photo": 4,
+    "value": 5,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "09:00",
+          "16:00"
+        ]
+      ],
+      "27": [
+        [
+          "09:00",
+          "16:00"
+        ]
+      ],
+      "28": [
+        [
+          "09:00",
+          "16:00"
+        ]
+      ]
+    },
+    "open": "09:00",
+    "close": "16:00",
+    "tags": [
+      "barraca",
+      "quiosque",
+      "peixe"
+    ],
+    "phone": "+5584987145164"
+  },
+  {
+    "id": "barravento",
+    "name": "Ponta do Barravento",
+    "lat": -6.2134646,
+    "lon": -35.078299,
+    "category": "Comer",
+    "description": "Ostras e frutos do mar no trecho sul de Cacimbinhas. O guia informa banheiro, ducha, redário e guarda-volumes.",
+    "access": "Aproxime-se pela RN-003. Ponto na escada junto ao restaurante. A descida exposta não é uma boa opção na chuva.",
+    "parking": "Estacionamento anunciado. Confirme o espaço para três e-bikes.",
+    "hours": "Todos os dias, 08:00–17:00.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.vivepipa.com/br/gastronomia/211-barravento-ostras-em-cacimbinhas",
+      "https://www.openstreetmap.org/node/10782588531",
+      "https://pipa.com.br/cacimbinhas/",
+      "https://www.openstreetmap.org/way/1159506501"
+    ],
+    "stay": 80,
+    "best": "almoço",
+    "effort": "médio",
+    "tide": "Cheque a faixa de areia e a liberação da escada.",
+    "rain": false,
+    "photo": 4,
+    "value": 5,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "27": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "28": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    "open": "08:00",
+    "close": "17:00",
+    "tags": [
+      "barraca",
+      "banheiro",
+      "chuveiro"
+    ],
+    "phone": "+5584988717633"
+  },
+  {
+    "id": "jegue",
+    "name": "Barraca do Jegue",
+    "lat": -6.1995432,
+    "lon": -35.081652,
+    "category": "Comer",
+    "description": "Peixe na tábua, camarão e carne de sol à beira-mar. Procure a escada com bandeirinhas e pergunte pelo peixe do dia.",
+    "access": "RN-003, 1339. O ponto fica na areia. Peça indicação da escada na rodovia e desça a pé. A casa informa banheiro.",
+    "parking": null,
+    "hours": "Planeje de 9h a 17h. O guia indica duas aberturas possíveis, às 8h ou às 9h.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://pipa.com.br/cacimbinhas/",
+      "https://www.vivepipa.com/br/gastronomia/147-bar-do-jegue-peixe-fresco-com-os-pes-na-areia"
+    ],
+    "stay": 75,
+    "best": "almoço",
+    "effort": "médio",
+    "tide": "Use a escada e evite o sopé da falésia.",
+    "rain": false,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "27": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "28": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "open": "09:00",
+    "close": "17:00",
+    "tags": [
+      "peixe",
+      "banheiro",
+      "quiosque"
+    ],
+    "phone": "+5584988677377"
+  },
+  {
+    "id": "solar",
+    "name": "Solar da Praia",
+    "lat": -6.181635,
+    "lon": -35.090426,
+    "category": "Comer",
+    "description": "Peixe inteiro, macaxeira e camarão sob telhado de palha na orla de Tibau. Boa pedida para dividir a mesa.",
+    "access": "Chegue pela Rua da Praia e termine a pé na areia. Confirme preço e tamanho do peixe antes de pedir.",
+    "parking": "A casa indica estacionamento. Confirme onde prender as bicicletas.",
+    "hours": "Todos os dias, 08:00–17:00.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://pipa.com.br/tibau-do-sul/",
+      "https://www.vivepipa.com/br/gastronomia/212-solar-da-praia-almoco-em-tibau-do-sul"
+    ],
+    "stay": 75,
+    "best": "almoço",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "27": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "28": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    "open": "08:00",
+    "close": "17:00",
+    "tags": [
+      "barraca",
+      "peixe",
+      "quiosque"
+    ],
+    "phone": "+5584991494564"
+  },
+  {
+    "id": "beta",
+    "name": "Barraca da Beta",
+    "lat": -6.2276639,
+    "lon": -35.0460604,
+    "category": "Comer",
+    "description": "Almoço perto do centro, com mesas na areia, petiscos e ingredientes locais. O guia indica banheiro e wi-fi.",
+    "access": "O marcador é aproximado no trecho do Largo São Sebastião. Confirme a localização da barraca pela placa na praia.",
+    "parking": null,
+    "hours": "Todos os dias, 09:00–18:00.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.openstreetmap.org/node/4976213922",
+      "https://pipa.com.br/praiadocentro/",
+      "https://www.vivepipa.com/br/gastronomia/145-barraca-da-beta-almoco-na-areia-da-praia-da-pipa"
+    ],
+    "stay": 65,
+    "best": "almoço",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "27": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "28": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    "open": "09:00",
+    "close": "18:00",
+    "tags": [
+      "banheiro",
+      "barraca",
+      "quiosque"
+    ],
+    "phone": "+5584994469424"
+  },
+  {
+    "id": "terramar",
+    "name": "TerraMar",
+    "lat": -6.228324,
+    "lon": -35.0507422,
+    "category": "Comer",
+    "description": "Almoço no centro com vista para o mar. Se o tempo virar, troque o deque por uma mesa no salão.",
+    "access": "Av. Baía dos Golfinhos, 585. O guia indica banheiro e opção de reserva.",
+    "parking": null,
+    "hours": "Todos os dias, das 11h à meia-noite.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.vivepipa.com/br/gastronomia/86-terramar-jantar-com-vista-para-o-mar-na-pipa",
+      "https://www.openstreetmap.org/node/10782710796"
+    ],
+    "stay": 75,
+    "best": "almoço",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "27": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "28": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ]
+    },
+    "open": "11:00",
+    "close": "24:00",
+    "tags": [
+      "banheiro"
+    ],
+    "phone": "+5584994988244"
+  },
+  {
+    "id": "altas-horas",
+    "name": "Altas Horas",
+    "lat": -6.2288577,
+    "lon": -35.0480068,
+    "category": "Comer",
+    "description": "Uma opção de comida caseira perto da praça, com feijão, macaxeira e guarnições no balcão.",
+    "access": "Av. Baía dos Golfinhos, 907. Confirme o preço atual, o que entra no prato e o funcionamento de domingo antes de contar com o almoço.",
+    "parking": null,
+    "hours": null,
+    "price": null,
+    "confidence": "baixa",
+    "sources": [
+      "https://pipa.com.br/altashoras/",
+      "https://www.openstreetmap.org/way/741224441"
+    ],
+    "stay": 50,
+    "best": "almoço",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 2,
+    "value": 3,
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "el-bodegon",
+    "name": "El Bodegón",
+    "lat": -6.2291413,
+    "lon": -35.0481508,
+    "category": "Comer",
+    "description": "Empanadas, milanesas e massas argentinas em uma pausa perto da Praça do Pescador.",
+    "access": "Procure o salão na Av. Baía dos Golfinhos. O mapa e o guia local situam a casa perto da praça.",
+    "parking": null,
+    "hours": "Todos os dias, 11:00–23:00.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.vivepipa.com/br/gastronomia/216-el-bodegon-cozinha-argentina-na-pipa",
+      "https://www.openstreetmap.org/node/10790902395"
+    ],
+    "stay": 70,
+    "best": "almoço",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 3,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "27": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "28": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
+    "open": "11:00",
+    "close": "23:00",
+    "phone": "+5584994850693"
+  },
+  {
+    "id": "lig-peg",
+    "name": "Lig Peg",
+    "lat": -6.2292084,
+    "lon": -35.0470529,
+    "category": "Comer",
+    "description": "Pastéis doces e salgados para comer no salão ou levar. Útil se o grupo quiser encurtar a parada.",
+    "access": "Na Av. Baía dos Golfinhos, na região do Largo São Sebastião. O guia indica banheiro para clientes.",
+    "parking": null,
+    "hours": "Sábado, domingo e segunda 11h–23h, segundo o guia. Pedidos digitais têm horários próprios. Confirme o atendimento no salão.",
+    "price": "No cardápio digital, pastel vegetariano a R$ 17 e de camarão com Catupiry a R$ 28. O preço no salão pode variar.",
+    "confidence": "média",
+    "sources": [
+      "https://b2f.app/ligpeg",
+      "https://www.vivepipa.com/br/gastronomia/242-pasteis-salgados-e-doces-na-lig-peg-pipa",
+      "https://www.openstreetmap.org/node/6927314504"
+    ],
+    "stay": 35,
+    "best": "almoço",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 3,
+    "value": 3,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "27": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "28": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
+    "open": "11:00",
+    "close": "23:00",
+    "tags": [
+      "pastelaria",
+      "banheiro"
+    ],
+    "phone": "+5584996006663"
+  },
+  {
+    "id": "umi",
+    "name": "UMI Fun Kitchen",
+    "lat": -6.2289835,
+    "lon": -35.0473879,
+    "category": "Comer",
+    "description": "Poke e ceviche no centro, com varanda e salão. Há opções vegetarianas, banheiro e serviço desde o café da manhã.",
+    "access": "Av. Baía dos Golfinhos, 965. Almoço a partir de 11h30. Na chuva, procure uma mesa interna.",
+    "parking": null,
+    "hours": "Diário. Café 7h30–11h30, almoço 11h30–16h30 e jantar até 0h30.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.openstreetmap.org/way/28662230",
+      "https://www.vivepipa.com/br/gastronomia/243-poke-e-ceviche-na-pipa-umi-fun-kitchen"
+    ],
+    "stay": 65,
+    "best": "almoço",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "07:30",
+          "24:00"
+        ]
+      ],
+      "27": [
+        [
+          "07:30",
+          "24:00"
+        ]
+      ],
+      "28": [
+        [
+          "07:30",
+          "24:00"
+        ]
+      ]
+    },
+    "open": "07:30",
+    "close": "24:00",
+    "tags": [
+      "café da manhã",
+      "banheiro"
+    ],
+    "phone": "+5584996162007"
+  },
+  {
+    "id": "aprecie",
+    "name": "Aprecíe",
+    "lat": -6.2293065,
+    "lon": -35.0497626,
+    "category": "Comer",
+    "description": "Uma mesa para depois da devolução, com peixes, camarões e massas na Rua dos Bem-Te-Vis.",
+    "access": "Rua dos Bem-Te-Vis, 43. Prefira o salão em caso de chuva e confirme a disponibilidade para três. A casa atende só à noite.",
+    "parking": null,
+    "hours": "Todos os dias, 18:00–23:00.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://aprecierestaurante.com.br/",
+      "https://www.vivepipa.com/br/gastronomia/246-aprecie-jantar-autoral-no-centro-da-pipa"
+    ],
+    "stay": 85,
+    "best": "livre",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "18:00",
+          "23:00"
+        ]
+      ],
+      "27": [
+        [
+          "18:00",
+          "23:00"
+        ]
+      ],
+      "28": [
+        [
+          "18:00",
+          "23:00"
+        ]
+      ]
+    },
+    "open": "18:00",
+    "close": "23:00",
+    "phone": "+5584991144885"
+  },
+  {
+    "id": "pier-29",
+    "name": "Pier 29",
+    "lat": -6.1829004,
+    "lon": -35.0908355,
+    "category": "Bar",
+    "description": "Uma escada colorida termina em um deque sobre a lagoa. Faça uma pausa para um crepe enquanto a luz baixa.",
+    "access": "Largo Barra de Tibau, 29. Desça a pé pelos degraus de madeira. Confira se há mesa antes de se instalar.",
+    "parking": null,
+    "hours": "Sexta a domingo 14h–18h30. Segunda a quinta 16h–18h30.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.vivepipa.com/br/gastronomia/285-pier-29-por-do-sol-na-lagoa-de-guarairas"
+    ],
+    "stay": 60,
+    "best": "pôr do sol",
+    "effort": "médio",
+    "tide": null,
+    "rain": false,
+    "photo": 5,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "14:00",
+          "18:30"
+        ]
+      ],
+      "27": [
+        [
+          "14:00",
+          "18:30"
+        ]
+      ],
+      "28": [
+        [
+          "16:00",
+          "18:30"
+        ]
+      ]
+    },
+    "open": "14:00",
+    "close": "18:30",
+    "phone": "+5584991445583"
+  },
+  {
+    "id": "ostras",
+    "name": "Ostras da Pipa",
+    "lat": -6.1906837,
+    "lon": -35.0987359,
+    "category": "Bar",
+    "description": "Uma balsa flutuante da associação de produtores locais para provar ostras cultivadas na própria Lagoa de Guaraíras.",
+    "access": "O ponto está na água. Confirme embarque, transporte e operação no (84) 99117-9372. Não tente chegar de bicicleta.",
+    "parking": null,
+    "hours": "Mapa de junho de 2025 indica 9h–22h. Funcionamento atual e travessia não confirmados.",
+    "price": null,
+    "confidence": "baixa",
+    "sources": [
+      "https://rn.agenciasebrae.com.br/cultura-empreendedora/balsa-alia-lazer-e-gastronomia-na-paradisiaca-lagoa-de-guarairas-em-tibau-do-sul-rn/",
+      "https://www.instagram.com/ostrasdapipa/",
+      "https://www.openstreetmap.org/node/12909825150"
+    ],
+    "stay": 120,
+    "best": "almoço",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 4,
+    "value": 4,
+    "checked": "2026-12-14",
+    "manualOnly": true,
+    "phone": "+5584991179372"
+  },
+  {
+    "id": "pipa-bikes",
+    "name": "Pipa Bikes",
+    "lat": -6.2279746,
+    "lon": -35.0524143,
+    "category": "Apoio",
+    "description": "Locação, passeios e oficina de bicicletas. Para assistência, confirme se atendem o modelo elétrico pelo (84) 99124-5008.",
+    "access": "Av. Baía dos Golfinhos, 480. O horário da oficina e eventual socorro externo precisam ser confirmados.",
+    "parking": null,
+    "hours": "Confirme diretamente com a equipe se a loja e a oficina abrem no domingo.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.pipabikes.com.br/contact",
+      "https://linktr.ee/pipabikes",
+      "https://pipa.com.br/pipa-bike/",
+      "https://www.openstreetmap.org/node/10782762827"
+    ],
+    "stay": 20,
+    "best": "livre",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 2,
+    "value": 5,
+    "checked": "2026-12-14",
+    "tags": [
+      "oficina",
+      "bicicleta",
+      "assistência",
+      "aluguel"
+    ],
+    "phone": "+5584991245008"
+  },
+  {
+    "id": "mercado",
+    "name": "Mercadinho São José",
+    "lat": -6.2290752,
+    "lon": -35.0484377,
+    "category": "Apoio",
+    "description": "Uma parada perto da praça para comprar água e lanches antes de sair da vila.",
+    "access": "Procure a loja 1 no centro, próxima à Praça do Pescador. A segunda unidade fica mais ao sul.",
+    "parking": null,
+    "hours": "O guia indica 7h–22h. Confirme o horário da unidade no domingo.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.openstreetmap.org/way/94257469",
+      "https://www.vivepipa.com/br/lojas/84-mercadinho-sao-jose-loja-1"
+    ],
+    "stay": 12,
+    "best": "livre",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 1,
+    "value": 5,
+    "checked": "2026-12-14",
+    "tags": [
+      "hidratação",
+      "água",
+      "mercado",
+      "lanche"
+    ],
+    "phone": "+558432462311"
+  },
+  {
+    "id": "conveniencia",
+    "name": "Conveniência da Pipa",
+    "lat": -6.2338899,
+    "lon": -35.0447087,
+    "category": "Apoio",
+    "description": "Bebidas e lanches no posto para reabastecer a mochila no caminho ao sul.",
+    "access": "Procure a loja no Posto BR. Cuidado com a entrada e saída de veículos.",
+    "parking": null,
+    "hours": "Todos os dias, 08:00–17:00.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.vivepipa.com/br/lojas/117-conveniencia-da-pipa"
+    ],
+    "stay": 10,
+    "best": "livre",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 1,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "27": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "28": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    "open": "08:00",
+    "close": "17:00",
+    "tags": [
+      "hidratação",
+      "água",
+      "lanche"
+    ]
+  },
+  {
+    "id": "farmacia",
+    "name": "Dose Certa Express",
+    "lat": -6.2286856,
+    "lon": -35.0501098,
+    "category": "Apoio",
+    "description": "Uma opção no centro para procurar protetor solar e itens pessoais que ficaram na hospedagem.",
+    "access": "Galeria Oásis, Av. Baía dos Golfinhos, 672. Confirme o estoque na loja.",
+    "parking": null,
+    "hours": "Todos os dias, 08:00–23:00.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.vivepipa.com/br/lojas/167-farmacia-dose-certa-express-farmacia-em-tibau-do-sul"
+    ],
+    "stay": 12,
+    "best": "livre",
+    "effort": "baixo",
+    "tide": null,
+    "rain": true,
+    "photo": 1,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ],
+      "27": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ],
+      "28": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ]
+    },
+    "open": "08:00",
+    "close": "23:00",
+    "tags": [
+      "farmácia",
+      "protetor"
+    ],
+    "phone": "+5584991895196"
+  },
+  {
+    "id": "terminal",
+    "name": "Terminal de ônibus de Pipa",
+    "lat": -6.2282712,
+    "lon": -35.0538547,
+    "category": "Apoio",
+    "description": "Referência para combinar um encontro ou buscar transporte alternativo de volta à hospedagem.",
+    "access": "Na área de estacionamento próxima à Galeria Kanto da Pipa. Confirme linhas no local. Não conte com embarque de e-bikes.",
+    "parking": null,
+    "hours": "Cadastro do terminal indica 5h40–20h30 no fim de semana e 5h–20h30 na segunda. Partidas variam.",
+    "price": null,
+    "confidence": "média",
+    "sources": [
+      "https://www.vivepipa.com/br/paginas-de-interesse/31-horarios-de-onibus/",
+      "https://www.openstreetmap.org/way/741236863",
+      "https://www.openstreetmap.org/way/741236864"
+    ],
+    "stay": 15,
+    "best": "livre",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 1,
+    "value": 4,
+    "checked": "2026-12-14",
+    "windows": {
+      "26": [
+        [
+          "05:40",
+          "20:30"
+        ]
+      ],
+      "27": [
+        [
+          "05:40",
+          "20:30"
+        ]
+      ],
+      "28": [
+        [
+          "05:00",
+          "20:30"
+        ]
+      ]
+    },
+    "open": "05:40",
+    "close": "20:30",
+    "tags": [
+      "ônibus",
+      "transporte"
+    ]
+  },
+  {
+    "id": "estacionamento",
+    "name": "Estacionamento do terminal",
+    "lat": -6.2291284,
+    "lon": -35.0543025,
+    "category": "Apoio",
+    "description": "Área mapeada junto à rodoviária para perguntar sobre guarda de bicicletas antes de seguir a pé pelo centro.",
+    "access": "Entre pela região da Galeria Kanto da Pipa e procure o responsável. A aceitação de bicicletas não está confirmada.",
+    "parking": "Pergunte sobre cobrança e onde prender o quadro. Sem confirmação de paraciclo ou vigilância.",
+    "hours": null,
+    "price": null,
+    "confidence": "baixa",
+    "sources": [
+      "https://www.vivepipa.com/br/paginas-de-interesse/31-horarios-de-onibus/",
+      "https://www.openstreetmap.org/way/741236864",
+      "https://www.openstreetmap.org/way/329384987"
+    ],
+    "stay": 10,
+    "best": "livre",
+    "effort": "baixo",
+    "tide": null,
+    "rain": false,
+    "photo": 1,
+    "value": 3,
+    "checked": "2026-12-14",
+    "tags": [
+      "bicicleta",
+      "estacionamento"
+    ]
+  }
+]
