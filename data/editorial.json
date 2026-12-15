@@ -9,7 +9,7 @@
       "Casal",
       "Criativas"
     ],
-    "pose": "Uma pessoa segura a prancha na frente e a outra atrás. De perfil, acompanhe a dupla com a lente 1× e espere os pés se desencontrarem."
+    "pose": "Em 1×, fique de lado para a dupla com a prancha acima das cabeças. Toque no rosto mais próximo e clique quando os passos se alternarem."
   },
   {
     "id": "ed-23561379",
@@ -21,7 +21,7 @@
       "Retratos",
       "Casal"
     ],
-    "pose": "Com o celular a um metro de altura, peça que ela caminhe até você e ele venha devagar. Use 1×, sem modo Retrato, e preserve os dois em foco."
+    "pose": "Em 1×, segure o iPhone na cintura. Ela caminha até você e ele fica atrás. Toque no rosto dela e clique antes que ela esconda o outro."
   },
   {
     "id": "ed-25105982",
@@ -33,7 +33,7 @@
       "Casal",
       "Retratos"
     ],
-    "pose": "Procure uma abertura na vegetação vista do caminho permitido. Ela leva a mão à nuca dele. Fotografe de lado em 2× no instante em que ela ri."
+    "pose": "Do caminho permitido, enquadre os dois de lado em 1× entre as folhas. Toque no rosto dela e clique quando ela rir com a mão na nuca dele."
   },
   {
     "id": "ed-34288417",
@@ -44,7 +44,7 @@
     "tags": [
       "Grupo"
     ],
-    "pose": "Apoiem o celular em lugar seco, na horizontal, e gravem 10 s em 4K. Joguem a bola entre vocês sem olhar para a câmera. Extraiam o quadro em que todos olham para cima."
+    "pose": "Apoie o iPhone na horizontal em local seco, em 1×. Toque no rosto do meio. Nos controles da Câmera, escolha Timer de 10 s e toque no botão branco. Entrem no quadro e lancem a bola no último segundo."
   },
   {
     "id": "ed-34288416",
@@ -56,7 +56,7 @@
       "Casal",
       "Retratos"
     ],
-    "pose": "Sentem lado a lado na sombra. Peça que ela conte algo ao ouvido dele e registre a resposta de frente, em 2×, com os guarda-sóis desfocados."
+    "pose": "Em 1×, aproxime o iPhone até os ombros preencherem a tela. Na sombra, toque no rosto dele e clique na reação ao segredo dela."
   },
   {
     "id": "ed-30217698",
@@ -68,7 +68,7 @@
       "Casal",
       "Criativas"
     ],
-    "pose": "Fotografe de costas com 35 mm, na altura do peito. Deixe uma sombra colorida de cada lado e peça que o casal se olhe sem parar de caminhar."
+    "pose": "Em 1×, fique atrás do casal com o iPhone no peito. Deixe um guarda-sol verde de cada lado. Toque em quem estiver mais perto e clique na troca de olhares, sem interromper a caminhada."
   },
   {
     "id": "ed-30217706",
@@ -80,7 +80,7 @@
       "Casal",
       "Natureza"
     ],
-    "pose": "Com o celular quase no chão, espere a onda recuar. Deixe o casal e o reflexo inteiros no enquadramento vertical. Mantenha a câmera longe da água."
+    "pose": "Na vertical em 1×, abaixe o iPhone longe da água até caber o reflexo inteiro. Toque no casal e clique logo depois que a onda recuar."
   },
   {
     "id": "ed-49076625",
@@ -92,7 +92,7 @@
       "Casal",
       "Criativas"
     ],
-    "pose": "Na areia firme, peça que os dois juntem as testas. Coloque a luz de outro celular atrás deles, escondida na altura dos ombros. Baixe a exposição até recuperar o azul do céu."
+    "pose": "Em 1×, na areia firme, esconda a luz de outro celular atrás dos ombros. Toque no perfil e arraste o sol para baixo até o céu ficar azul. Clique quando as testas se tocarem."
   },
   {
     "id": "ed-24056888",
@@ -104,7 +104,7 @@
       "Casal",
       "Retratos"
     ],
-    "pose": "Do interior do platô, enquadre em 50 mm. Os dois ficam de perfil e bem longe do desnível. Peça a ele que diga alguma coisa entre dois beijos.",
+    "pose": "No interior do platô, longe da borda, enquadre os dois de perfil em 1×. Toque na bochecha dela. Peça que ele fale algo entre dois beijos e clique no sorriso.",
     "context": "A série é de Pipa. A identificação do platô vem da paisagem, sem posição exata publicada."
   },
   {
@@ -117,7 +117,7 @@
       "Casal",
       "Natureza"
     ],
-    "pose": "Escolha piso firme e afastado da borda. Enquadre com 1×, abra espaço na direção do olhar e espere o vento levantar a barra do vestido.",
+    "pose": "Em piso firme e longe da borda, use 1× com o casal à direita. Toque na roupa branca e clique quando a barra do vestido levantar.",
     "context": "O ensaio indica Pipa. O ponto foi associado ao Chapadão pelo relevo visível."
   },
   {
@@ -129,7 +129,7 @@
     "tags": [
       "Casal"
     ],
-    "pose": "Fique no início da escada, sem fechar a passagem. Peça que desçam em ritmos diferentes e se olhem no terceiro degrau. Faça uma sequência vertical em 1×."
+    "pose": "Em 1× na vertical, fique no patamar sem fechar a passagem. Toque em quem está à frente. Clique duas ou três vezes quando se olharem no terceiro degrau."
   },
   {
     "id": "ed-23454256",
@@ -141,7 +141,7 @@
       "Casal",
       "Criativas"
     ],
-    "pose": "De um nível superior aberto ao público, procure um banco abaixo. Um senta e o outro apoia a cabeça no colo. Corte a parede acima dos vasos para enfatizar a geometria."
+    "pose": "De um nível superior aberto ao público, aponte o iPhone para baixo em 1×. Deixe o banco entre os vasos. Toque em quem está sentado e clique quando o outro deitar no colo."
   },
   {
     "id": "ed-24056885",
@@ -153,7 +153,7 @@
       "Casal",
       "Criativas"
     ],
-    "pose": "À noite, aproxime a câmera de luzinhas de uma vitrine e mantenha os dois a alguns passos delas. Trave o foco no rosto iluminado e procure uma abertura entre os pontos de luz."
+    "pose": "Em 1×, aproxime o iPhone das luzinhas da vitrine. Toque no rosto iluminado ao fundo. Clique quando os dois aparecerem entre as luzes e segure firme até a captura terminar."
   },
   {
     "id": "ed-24056881",
@@ -164,7 +164,7 @@
     "tags": [
       "Casal"
     ],
-    "pose": "Adapte a ideia à ladeira. Fique embaixo com 2×, deixe os dois numa faixa de luz e use a perspectiva das fachadas para concentrar o olhar.",
+    "pose": "No pé da ladeira, use 1×. Deixe as fachadas apontarem para os dois. Toque no rosto iluminado e clique com os dois parados na faixa de luz.",
     "context": "Foto no centro de Pipa. A escadaria original não foi identificada como Rua do Céu."
   },
   {
@@ -178,7 +178,7 @@
       "Criativas",
       "Pôr do sol"
     ],
-    "pose": "Abaixe a câmera até recortar os dois contra o céu. Peça que aproximem só as testas e exponha para a parte mais clara do horizonte."
+    "pose": "Em 1×, abaixe o iPhone até aparecer céu entre os queixos. Toque no céu e arraste o sol para baixo até distinguir os perfis. Clique no encontro das testas."
   },
   {
     "id": "ed-24056879",
@@ -190,7 +190,7 @@
       "Casal",
       "Pôr do sol"
     ],
-    "pose": "Fique duas fileiras atrás do casal. Use 2× entre as folhas, deixe o ombro dele mais baixo e espere que ela vire o rosto para conversar."
+    "pose": "Duas fileiras atrás, use 1× entre as folhas. Toque no rosto dela quando virar para conversar. Clique antes que o ombro dele cubra o sorriso."
   },
   {
     "id": "ed-lagoa",
@@ -202,7 +202,7 @@
       "Casal",
       "Pôr do sol"
     ],
-    "pose": "Na primeira foto do ensaio, repare no espelho na água. Busque uma faixa rasa vista da margem firme, abaixe o celular e abra espaço abaixo dos pés."
+    "pose": "Na primeira foto, observe o reflexo. Da margem firme, abaixe o iPhone em 1× e deixe espaço sob os pés. Toque no céu e clique quando as duas silhuetas se repetirem na água."
   },
   {
     "id": "ed-27353952",
@@ -214,7 +214,7 @@
       "Casal",
       "Pôr do sol"
     ],
-    "pose": "Use 2× com a lente na altura dos ombros. Desloque o fotógrafo lateralmente até o sol sair de trás dos rostos. Fotografe antes do beijo."
+    "pose": "Em 1× na altura dos ombros, desloque o iPhone de lado para deixar o sol à esquerda. Toque no céu entre os perfis e clique antes do beijo."
   },
   {
     "id": "ed-7385237",
@@ -226,7 +226,7 @@
       "Retratos",
       "Casal"
     ],
-    "pose": "Fique atrás da pessoa de costas. Peça que a outra aperte o abraço e abra os olhos na sua direção. Em 85 mm, faça o corte logo acima da mão.",
+    "pose": "Em 1×, aproxime o iPhone por trás de quem abraça até o ombro ocupar a parte de baixo. Toque no olho visível e clique assim que o abraço apertar.",
     "context": "Ensaio feito em Tibau do Sul, na faixa de praia. A referência é para o município, sem praia exata confirmada."
   },
   {
@@ -239,7 +239,7 @@
       "Casal",
       "Criativas"
     ],
-    "pose": "Fique parado em local seco e peça que corram se afastando da câmera. Um olha sobre o ombro no último passo. Faça uma sequência curta em 35 mm.",
+    "pose": "Em 1× na vertical, fique na areia seca. Toque em quem vai olhar para trás. Arraste o botão branco para a esquerda enquanto correm e solte depois da virada.",
     "context": "Ensaio feito na costa de Tibau do Sul. O autor não identifica o trecho exato."
   },
   {
@@ -251,7 +251,7 @@
     "tags": [
       "Retratos"
     ],
-    "pose": "Deixe a luz vir do céu aberto. Faça uma vertical em 2× da cintura para cima. Peça que ela relaxe os ombros e abra os olhos aos poucos. O primeiro disparo é antes de abrir."
+    "pose": "Na vertical em 1×, enquadre da cintura para cima, de frente para a luz. Toque no rosto e clique no sorriso antes de ela abrir os olhos."
   },
   {
     "id": "ed-34288434",
@@ -263,7 +263,7 @@
       "Grupo",
       "Retratos"
     ],
-    "pose": "Juntem os ombros e deixem a pessoa do centro meio passo atrás. Apoiem o celular em 1×, acionem o temporizador e encostem as cabeças na última contagem."
+    "pose": "Apoie o iPhone em 1× e toque no rosto central. Nos controles da Câmera, escolha Timer de 10 s e toque no botão branco. Juntem os ombros e encostem as cabeças na última contagem."
   },
   {
     "id": "ed-34288436",
@@ -274,7 +274,7 @@
     "tags": [
       "Retratos"
     ],
-    "pose": "Fique na areia seca com 2× ou 85 mm. Peça que ele caminhe em diagonal à beira da água e vire o rosto quando ouvir o próprio nome. Deixe ar no lado do olhar."
+    "pose": "Da areia seca, enquadre em 1× e deixe espaço na direção do olhar. Toque no rosto dele, chame pelo nome e clique quando virar de lado."
   },
   {
     "id": "ed-escada",
@@ -286,7 +286,7 @@
       "Retratos",
       "Natureza"
     ],
-    "pose": "Na seção Cacimbinhas, repare na distância entre a pessoa e a câmera. Fique no patamar e faça uma vertical em 1× enquanto a pessoa desce com a mão no corrimão. Preserve a passagem."
+    "pose": "Na seção Cacimbinhas, observe a posição central. Do patamar livre, enquadre a escada na vertical em 1×. Toque na pessoa e clique quando ela descer com a mão no corrimão."
   },
   {
     "id": "ed-costa",
@@ -298,7 +298,7 @@
       "Retratos",
       "Natureza"
     ],
-    "pose": "Veja a segunda foto da seção Praia de Cacimbinhas. Recrie a escala pelo enquadramento aberto, com a pessoa em perfil em área autorizada e longe da borda. Deixe a curva livre à esquerda."
+    "pose": "Na segunda foto de Cacimbinhas, observe a curva à esquerda. Em área autorizada, longe da borda, use 1×. Toque na camiseta à direita e clique quando a pessoa ficar de perfil."
   },
   {
     "id": "ed-gazebo",
@@ -310,7 +310,7 @@
       "Retratos",
       "Pôr do sol"
     ],
-    "pose": "Na seção Pôr do sol em Tibau do Sul, procure o gazebo. Se puderem usar a mesa, sente uma pessoa de costas e outra de perfil. Fotografe em 1× entre as cortinas, mantendo o reflexo livre."
+    "pose": "Na seção Pôr do sol em Tibau do Sul, procure o gazebo. Se a mesa estiver liberada, use 1× entre as cortinas. Toque no perfil e clique quando o reflexo aparecer ao lado dos dois."
   },
   {
     "id": "ed-gramado",
@@ -322,7 +322,7 @@
       "Casal",
       "Natureza"
     ],
-    "pose": "Busque a imagem dos dois no gramado. Adapte na margem pública em piso firme, com roupa de cor contrastante. Enquadre bem aberto e espere os dois caminharem lado a lado.",
+    "pose": "Procure a dupla no gramado. Na margem pública e firme, use 1× com bastante paisagem. Toque na dupla e clique quando caminhar lado a lado com espaço entre os corpos.",
     "context": "A imagem é do gramado privado do Kilombo Villas, em Sibaúma. A composição pode ser adaptada à margem do rio."
   },
   {
@@ -335,7 +335,7 @@
       "Retratos",
       "Criativas"
     ],
-    "pose": "Na seção Rua do Céu, repare no contraste entre as cores e a roupa. Faça uma foto vertical em 1× com o celular acima da linha dos olhos. Peça meio giro e fotografe antes de o tecido parar.",
+    "pose": "Na seção Rua do Céu, observe a saia preta. Use 1× na vertical acima dos olhos. Toque no rosto, peça meio giro e clique antes de o tecido parar.",
     "context": "O piso e a decoração podem ter mudado desde a publicação."
   },
   {
@@ -348,7 +348,7 @@
       "Casal",
       "Natureza"
     ],
-    "pose": "Na faixa de areia liberada, faça um quadro horizontal com muito espaço em cima. Um olha o mar e o outro anda devagar, sem cruzar a silhueta. Evite ninhos e mantenha distância da falésia.",
+    "pose": "Na areia liberada, longe dos ninhos e da falésia, use 1× na horizontal com bastante céu. Toque na pessoa parada e clique quando a outra passar sem cruzar a silhueta.",
     "context": "Pose fotografada no Madeiro. Aqui é uma adaptação para a areia aberta da Praia das Minas."
   },
   {
@@ -361,7 +361,7 @@
       "Retratos",
       "Casal"
     ],
-    "pose": "Use 2× ou 70 mm, do próprio caminho. Fique junto à folhagem sem tocá-la, com o casal em uma abertura de luz mais à frente. Faça uma variação individual, com o rosto virado para o claro.",
+    "pose": "Do caminho, aproxime o iPhone das folhas sem tocá-las, em 1×. Toque no rosto iluminado entre os galhos e clique quando os dois olharem para a luz.",
     "context": "Foto da série feita em Pipa. Use o enquadramento na trilha sinalizada do Santuário. O local exato da foto não foi publicado."
   },
   {
@@ -374,7 +374,7 @@
       "Casal",
       "Natureza"
     ],
-    "pose": "Se a passagem e a volta estiverem liberadas, fique na areia firme com 1× e mantenha o horizonte reto. Espere os dois se afastarem até virarem duas formas distintas. Não bloqueie a rota de volta.",
+    "pose": "Só com ida e volta liberadas, fique na areia firme e deixe o horizonte reto em 1×. Toque na dupla e clique quando as duas formas se separarem. Mantenham a passagem livre.",
     "context": "Referência de escala da costa de Tibau do Sul. A imagem não comprova acesso à baía."
   },
   {
@@ -387,6 +387,6 @@
       "Grupo",
       "Bicicletas"
     ],
-    "pose": "Na seção Chapadão, veja como as duas rodas se separam. Faça a versão com as bicicletas paradas, no interior do platô e longe da borda. Uma pessoa olha para a câmera e a outra ajeita o capacete."
+    "pose": "Na seção Chapadão, observe as rodas separadas. No interior do platô, longe da borda, enquadre as bikes paradas em diagonal com 1×. Toque em quem olha para a câmera e clique quando o outro ajustar o capacete."
   }
 ]
